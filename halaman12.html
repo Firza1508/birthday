@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U will Be ???</title>
+    <link rel="stylesheet" href="style/tema.css">
+
+<link rel="stylesheet" href="style/style12.css">
+    
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous">
+<link rel="stylesheet" href="style/tambahan.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>U WILL BE MY<br>GIRLFRIEND AGAIN ?</h1>
+
+    <div class="pilihan">
+
+        <a href="halaman13.html" class="yes">
+            YES
+        </a>
+
+        <span class="slash">/</span>
+
+        <button class="no" id="noButton" onclick="tidakBoleh()">
+            NO
+        </button>
+
+    </div>
+
+</div>
+
+<a href="halaman11.html" class="bck">Kembali</a>
+<a href="halaman13.html" class="nxt">Next</a>
+
+
+<script>
+
+let sudahPencetNo = false;
+let jumlahNo = 0;
+
+function tidakBoleh() {
+
+    jumlahNo++;
+
+    // NO PERTAMA
+    if (jumlahNo === 1) {
+
+        alert("GA ADA PENOLAKAN");
+
+        // Setelah alert ditutup,
+        // tombol NO mengecil
+        let tombolNo = document.getElementById("noButton");
+
+        tombolNo.style.transform = "scale(0.8)";
+
+        // Tombol pindah sedikit
+        tombolNo.style.position = "relative";
+        tombolNo.style.left = "40px";
+    }
+
+    // NO KEDUA
+    else if (jumlahNo === 2) {
+
+        alert("Coba pencet YES dulu deh");
+
+        let tombolNo = document.getElementById("noButton");
+
+        tombolNo.style.transform = "scale(0.6)";
+        tombolNo.style.left = "-50px";
+    }
+
+    // NO KETIGA DAN SETERUSNYA
+    else {
+
+        alert("Masih mau pencet NO?");
+
+        let tombolNo = document.getElementById("noButton");
+
+        // Membuat tombol semakin kecil
+        let ukuran = Math.max(0.3, 0.6 - ((jumlahNo - 2) * 0.1));
+
+        tombolNo.style.transform = "scale(" + ukuran + ")";
+
+        // Pindahkan secara acak
+        let x = Math.floor(Math.random() * 150) - 75;
+
+        tombolNo.style.left = x + "px";
+    }
+}
+
+</script>
+
+<script src="style/tema.js"></script>
+</body>
+</html>

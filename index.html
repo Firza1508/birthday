@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gift Website</title>
+<link rel="stylesheet" href="style/tema.css">
+<link rel="stylesheet" href="style/style1.css">
+</head>
+<body>
+
+<div class="wrap tengah">
+    <div class="gembok detak">❤️</div>
+    <h1 class="judul">ENTER YOUR BIRTHDAY!!!</h1>
+    <p class="sub">masukin tanggal lahir kamu ya sayang ❤️</p>
+
+    <div id="display">
+        <div class="box"></div><div class="box"></div><div class="box"></div>
+        <div class="box"></div><div class="box"></div><div class="box"></div>
+    </div>
+
+    <div class="keypad">
+        <button onclick="inputNumber('1')">1</button>
+        <button onclick="inputNumber('2')">2</button>
+        <button onclick="inputNumber('3')">3</button>
+        <button onclick="inputNumber('4')">4</button>
+        <button onclick="inputNumber('5')">5</button>
+        <button onclick="inputNumber('6')">6</button>
+        <button onclick="inputNumber('7')">7</button>
+        <button onclick="inputNumber('8')">8</button>
+        <button onclick="inputNumber('9')">9</button>
+        <button class="aksi" onclick="hapus()">←</button>
+        <button onclick="inputNumber('0')">0</button>
+        <button class="aksi" onclick="hapusSemua()">C</button>
+    </div>
+    <p id="pesan-salah"></p>
+</div>
+
+<script src="style/tema.js"></script>
+<script src="style/script1.js"></script>
+</body>
+</html>
